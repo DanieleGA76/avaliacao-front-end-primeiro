@@ -1,0 +1,27 @@
+body{
+    background: linear-gradient(#86e9f0, #2fb3bd, #1d8fa3);
+    margin: 35px;
+}
+h1{
+    color: green;
+    text-align: center;
+}
+h2{
+    text-align: center;
+    color: #266e26;
+}
+h3{
+    color: #133313;
+}
+p{
+    color: #285028;
+}
+img{
+    width: 100px;
+}
+button{
+    background: linear-gradient(135deg, #157aa1, #1d76c9ce);
+}
+footer{
+    text-align: center;
+}
